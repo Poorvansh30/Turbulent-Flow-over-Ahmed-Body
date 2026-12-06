@@ -30,23 +30,22 @@ The $25^\circ$-slant Ahmed body operates near the critical drag-crisis angle ($3
 ## 3. Key Flow-Field & Validation Visuals
 
 ### Slant Velocity Profiles & Wall Shear Stress Topology
-*Comparison against Lienhart et al. (2002) LDA data at six symmetry-plane stations and top-view $C_{f,s}$ separation/reattachment contours.*
+Comparison against Lienhart et al. (2002) LDA data at six symmetry-plane stations and top-view $C_{f,s}$ separation/reattachment contours.
 ![Slant Velocity Validation](images/slant_velocity_profiles.png)
 ![Wall Shear Stress](images/slant_cf_topology.png)
 
 ### Wake Cross-Section ($x - x_{\text{base}} = 80\text{ mm}$)
-*All three RANS models accurately capture the C-pillar vortex core position ($y \approx 0.16\text{ m}, z \approx 0.27\text{ m}$) compared to mirrored LDA measurements.*
+All three RANS models accurately capture the C-pillar vortex core position ($y \approx 0.16\text{ m}, z \approx 0.27\text{ m}$) compared to mirrored LDA measurements.
 ![Wake Cross Section](images/wake_cross_section.png)
 
 ### 3D C-Pillar Vortex Roll-Up & Streamwise Vorticity ($\omega_x$)
-*ParaView 3D streamlines and streamwise vorticity iso-surfaces ($\omega_x = 100\text{--}1000\text{ s}^{-1}$) isolating the longitudinal trailing vortex tube.*
+ParaView 3D streamlines and streamwise vorticity iso-surfaces ($\omega_x = 100\text{--}1000\text{ s}^{-1}$) isolating the longitudinal trailing vortex tube.
 ![Vortex Isosurface](images/vorticity_iso_250.png)
 
 ---
 
 ## 4. Repository Structure
 ```text
-├── case_setup/          # OpenFOAM template case (0/, constant/, system/)
 ├── scripts/             # Python post-processing & validation plotting scripts
 ├── docs/                # Final presentation & ParaView post-processing PDFs
 └── images/              # Figures embedded in this README
