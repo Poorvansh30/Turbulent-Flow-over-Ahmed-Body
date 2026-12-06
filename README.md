@@ -40,7 +40,10 @@ All three RANS models accurately capture the C-pillar vortex core position ($y \
 
 ### 3D C-Pillar Vortex Roll-Up & Streamwise Vorticity ($\omega_x$)
 ParaView 3D streamlines and streamwise vorticity iso-surfaces ($\omega_x = 100\text{--}1000\text{ s}^{-1}$) isolating the longitudinal trailing vortex tube.
+![Vortex Isosurface](images/vorticity_iso_100.png)
 ![Vortex Isosurface](images/vorticity_iso_250.png)
+![Vortex Isosurface](images/vorticity_iso_1000.png)
+
 
 ---
 
